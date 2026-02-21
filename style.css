@@ -1,0 +1,202 @@
+body {
+    background-color: rgb(255, 255, 255);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.container {
+    margin: 170px 500px 0 500px;
+    background-color: lightblue;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 500px;
+    width: 380px;
+    border-radius: 25px;
+}
+
+.div1 {
+    margin-top: 25px;
+    gap: 10px;
+    margin-left: 20px;
+}
+
+.searchArea {
+    border: 0cap;
+    border-radius: 25px;
+    height: 30px;
+    width: 250px;
+    margin-right: 10px;
+    padding: 5px;
+    text-align: left;
+}
+
+.searchIcon {
+    height: 40px;
+    width: 40px;
+    border-radius: 100%;
+    border: 0cap;
+    background-color: white;
+}
+
+.searchPng {
+    height: 10px;
+    width: 10px;
+
+}
+
+.div2 {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.weatherIcon {
+    height: 150px;
+    width: 150px;
+}
+
+#degrees {
+    color: white;
+    font-size: 50px;
+    display: flex;
+    justify-content: center;
+
+}
+
+#extraInfo {
+    color: white;
+    display: flex;
+    justify-content: center;
+    font-size: 20px;
+    margin: 0%;
+    padding: 0%;
+}
+
+#cityName {
+    color: white;
+    font-size: 40px;
+    display: flex;
+    justify-content: center;
+
+}
+
+
+.div4 {
+    margin-top: 50px;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.Icon {
+    display: flex;
+    height: 40px;
+    width: 40px;
+}
+
+.f1a {
+    margin-left: 30px;
+}
+
+.f1b {
+    display: flex;
+    flex-direction: column;
+    margin-right: 60px;
+    color: white;
+
+}
+
+
+.f2b {
+    display: flex;
+    flex-direction: column;
+    color: white;
+    margin-right: 0px;
+}
+
+.showMore {
+    color: white;
+    display: flex;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 17px;
+}
+
+.showMore:hover {
+    color: rgb(255, 255, 255);
+    cursor: pointer;
+    transform: translateY(-5px);
+    transition: all 0.3s ease;
+}
+
+.showMore:active {
+
+    transform: translateY(0px);
+}
+
+
+.minDiv {
+    margin: -500px 0px 0 900px;
+    background-color: lightblue;
+    display: none;
+    flex-direction: column;
+    height: 500px;
+    width: 380px;
+    border-radius: 25px;
+    color: white;
+    font-size: 20px;
+    transition: transform 0.3s ease;
+}
+
+/* .svg1{
+    transform: rotate(180deg);
+} */
+
+.svg1 {
+    transition: transform 0.3s ease;
+    /* smooth rotation */
+}
+
+.svg1.rotated {
+    transform: rotate(90deg);
+    /* rotated state */
+}
+
+.minDiv .weatherIcon {
+    height: 80px;
+    width: 80px;
+    display: flex;
+    margin: 0px;
+}
+
+.extraIcon {
+    display: flex;
+    height: 35px;
+    width: 35px;
+    margin: 0px;
+    padding: 0px;
+}
+
+.minDiv div {
+    display: flex;
+    flex-direction: row;
+}
+
+.divE1,
+.divE2,
+.divE3,
+.divE4,
+.divE5,
+.divE6,
+.divE7 {
+    border: 2px solid rgb(255, 255, 255);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 5px;
+    padding: 10px;
+    margin-top: 0px;
+    height: 40px;
+}
